@@ -1,0 +1,22 @@
+# Ignore data and environment folders
+data/
+patent_env/
+
+# Python specific ignores
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+venv/
+env/
+
+# IDE specific files
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Logs and databases
+*.log
+*.sqlite
